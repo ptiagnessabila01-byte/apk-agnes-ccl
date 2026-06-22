@@ -1,0 +1,598 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- HEADER PANEL -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/primary_medium"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="16dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:padding="8dp"
+            android:src="@android:drawable/ic_media_previous"
+            app:tint="#FFFFFF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:text="Terima Barang"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>
+
+    <!-- FORM INPUT CONTROLLER -->
+<ScrollView
+android:layout_width="match_parent"
+android:layout_height="0dp"
+android:layout_weight="1"
+android:fillViewport="true">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- KARTU PURCHASE ORDER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_card"
+        android:backgroundTint="#F2F4F5"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="PURCHASE ORDER"
+            android:textColor="#55665C"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_status"
+            android:backgroundTint="@color/primary_surface"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="4dp"
+        android:text="Dalam Proses"
+        android:textColor="@color/primary"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="PO-2023-0892-WKU"
+        android:textColor="#191C1D"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- DETAIL VENDOR -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@android:drawable/ic_menu_manage"
+            app:tint="#667085" />
+
+        <TextView
+            android:id="@+id/tvVendor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="-"
+            android:textColor="#191C1D"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- DETAIL TANGGAL PESAN -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@android:drawable/ic_menu_my_calendar"
+            app:tint="#667085" />
+
+        <TextView
+            android:id="@+id/tvTanggalPesan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="-"
+            android:textColor="#191C1D"
+            android:textSize="14sp" />
+    </LinearLayout>
+</LinearLayout>
+
+<!-- SUB HEADER: DAFTAR ITEM -->
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="24dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Daftar Item (1)"
+        android:textColor="@color/primary"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Wajib Diisi"
+        android:textColor="#E53E3E"
+    android:textSize="12sp"
+    android:textStyle="bold" />
+</LinearLayout>
+
+<!-- KARTU DAFTAR ITEM -->
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    android:background="@drawable/bg_card"
+    android:backgroundTint="#F2F4F5"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvNamaBarang"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:textColor="#191C1D"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvTargetJumlah"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Target : 0"
+                android:textColor="#55665C"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:background="@drawable/bg_circle_green"
+            android:backgroundTint="#C2D5C9"
+            android:gravity="center">
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@android:drawable/checkbox_on_background"
+                app:tint="@color/primary" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- INPUT JUMLAH DITERIMA -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="bottom"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jumlah Diterima"
+                android:textColor="#55665C"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etJumlah"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_input"
+                android:backgroundTint="#FFFFFF"
+            android:inputType="number"
+            android:paddingHorizontal="14dp"
+            android:text="500"
+            android:textColor="#191C1D"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_succes"
+            android:backgroundTint="@color/primary_surface"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="6dp"
+            android:text="✓ Sesuai"
+            android:textColor="@color/primary"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>
+
+<!-- SEKSI DETAIL PENERIMAAN -->
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="24dp"
+    android:text="Detail Penerimaan"
+    android:textColor="@color/primary"
+    android:textSize="16sp"
+    android:textStyle="bold" />
+
+<!-- TANGGAL DITERIMA -->
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="14dp"
+    android:text="Tanggal Diterima"
+    android:textColor="#55665C"
+    android:textSize="13sp"
+    android:textStyle="bold" />
+
+<EditText
+    android:id="@+id/etTanggal"
+    android:layout_width="match_parent"
+    android:layout_height="52dp"
+    android:layout_marginTop="6dp"
+    android:background="@drawable/bg_input"
+    android:backgroundTint="#F2F4F5"
+    android:focusable="false"
+    android:hint="Pilih tanggal"
+    android:paddingHorizontal="16dp"
+    android:textColor="#191C1D"
+    android:textColorHint="#94A3B8"
+    android:textSize="14sp" />
+
+<!-- NAMA PENERIMA -->
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    android:text="Penerima"
+    android:textColor="#55665C"
+    android:textSize="13sp"
+    android:textStyle="bold" />
+
+<EditText
+    android:id="@+id/etPenerima"
+    android:layout_width="match_parent"
+    android:layout_height="52dp"
+    android:layout_marginTop="6dp"
+    android:background="@drawable/bg_input"
+    android:backgroundTint="#F2F4F5"
+    android:hint="Masukkan nama penerima"
+    android:paddingHorizontal="16dp"
+    android:textColor="#191C1D"
+    android:textColorHint="#94A3B8"
+    android:textSize="14sp" />
+
+<!-- SEKSI KONDISI & CATATAN -->
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="24dp"
+    android:text="Kondisi &amp; Catatan"
+    android:textColor="@color/primary"
+    android:textSize="16sp"
+    android:textStyle="bold" />
+
+<!-- CHECKBOXES -->
+<CheckBox
+    android:id="@+id/checkQty"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    android:background="@drawable/bg_card"
+    android:backgroundTint="#F2F4F5"
+    android:buttonTint="@color/primary"
+    android:padding="14dp"
+    android:text="Kuantitas Sesuai Surat Jalan"
+    android:textColor="#191C1D"
+    android:textSize="14sp" />
+
+<CheckBox
+    android:id="@+id/checkKualitas"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp"
+    android:background="@drawable/bg_card"
+    android:backgroundTint="#F2F4F5"
+    android:buttonTint="@color/primary"
+    android:padding="14dp"
+    android:text="Kualitas Baik (Tidak Rusak/Bocor)"
+    android:textColor="#191C1D"
+    android:textSize="14sp" />
+
+<!-- CATATAN KONDISI -->
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    android:text="Catatan Kondisi Barang"
+    android:textColor="#55665C"
+    android:textSize="13sp"
+    android:textStyle="bold" />
+
+<EditText
+    android:id="@+id/etCatatan"
+    android:layout_width="match_parent"
+    android:layout_height="100dp"
+    android:layout_marginTop="6dp"
+    android:background="@drawable/bg_input"
+    android:backgroundTint="#F2F4F5"
+    android:gravity="top"
+    android:hint="Contoh: 2 kemasan pupuk sedikit lembab..."
+    android:padding="16dp"
+    android:textColor="#191C1D"
+    android:textColorHint="#94A3B8"
+    android:textSize="14sp" />
+
+<!-- LAMPIRAN FOTO BUKTI ─────────────────────────────────────────────── -->
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="24dp"
+    android:text="Scan Bukti Barang"
+    android:textColor="@color/primary"
+    android:textSize="16sp"
+    android:textStyle="bold" />
+
+<!-- Tombol ambil foto -->
+<LinearLayout
+    android:id="@+id/layoutFotoBukti"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp"
+    android:background="@drawable/bg_card"
+    android:backgroundTint="@color/primary_surface"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:gravity="center_vertical"
+    android:foreground="?android:attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true">
+
+    <ImageView
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@android:drawable/ic_menu_camera"
+        app:tint="@color/primary" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="14dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Scan Bukti Barang"
+            android:textColor="@color/primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvJumlahFoto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Klik untuk scan bukti barang"
+            android:textColor="#55665C"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_status"
+        android:backgroundTint="#C2D5C9"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="4dp"
+        android:text="📷"
+        android:textSize="16sp" />
+
+</LinearLayout>
+
+<!-- Preview foto yang sudah diambil -->
+<LinearLayout
+    android:id="@+id/layoutPreviewFoto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp"
+    android:orientation="horizontal"
+    android:visibility="gone">
+
+    <!-- Foto 1 -->
+    <FrameLayout
+        android:id="@+id/frameFoto1"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        android:layout_weight="1"
+        android:layout_marginEnd="4dp"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/imgFoto1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:background="#E0E0E0"/>
+
+        <ImageView
+            android:id="@+id/btnHapusFoto1"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="4dp"
+            android:src="@android:drawable/ic_delete"
+            android:background="#CC000000"
+            android:padding="3dp"
+            app:tint="#FFFFFF"/>
+    </FrameLayout>
+
+    <!-- Foto 2 -->
+    <FrameLayout
+        android:id="@+id/frameFoto2"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        android:layout_weight="1"
+        android:layout_marginHorizontal="4dp"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/imgFoto2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:background="#E0E0E0"/>
+
+        <ImageView
+            android:id="@+id/btnHapusFoto2"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="4dp"
+            android:src="@android:drawable/ic_delete"
+            android:background="#CC000000"
+            android:padding="3dp"
+            app:tint="#FFFFFF"/>
+    </FrameLayout>
+
+    <!-- Foto 3 -->
+    <FrameLayout
+        android:id="@+id/frameFoto3"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        android:layout_weight="1"
+        android:layout_marginStart="4dp"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/imgFoto3"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:background="#E0E0E0"/>
+
+        <ImageView
+            android:id="@+id/btnHapusFoto3"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="4dp"
+            android:src="@android:drawable/ic_delete"
+            android:background="#CC000000"
+            android:padding="3dp"
+            app:tint="#FFFFFF"/>
+    </FrameLayout>
+
+</LinearLayout>
+
+    <!-- EXTRA BOTTOM SCROLLABLE SPACE -->
+<Space
+android:layout_width="match_parent"
+android:layout_height="40dp" />
+    </LinearLayout>
+    </ScrollView>
+
+    <!-- FIXED ACTION BUTTON ACTION PANEL -->
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:background="#FAFAFA"
+android:elevation="8dp"
+android:padding="16dp">
+
+<com.google.android.material.button.MaterialButton
+    android:id="@+id/btnSimpan"
+    android:layout_width="match_parent"
+    android:layout_height="54dp"
+    android:text="Simpan &amp; Konfirmasi"
+    android:textAllCaps="false"
+    android:textColor="#FFFFFF"
+android:textSize="15sp"
+android:textStyle="bold"
+app:backgroundTint="@color/primary"
+app:cornerRadius="12dp"
+app:icon="@android:drawable/ic_menu_send"
+app:iconGravity="textStart"
+app:iconPadding="10dp"
+app:iconTint="#FFFFFF"
+app:elevation="0dp" />
+</LinearLayout>
+
+    </LinearLayout>

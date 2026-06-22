@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginTop="6dp"
+    android:layout_marginBottom="6dp"
+    app:cardBackgroundColor="#FFFFFF"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="0dp"
+    app:strokeColor="#E2E8F0"
+    app:strokeWidth="1dp">
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="vertical"
+    android:background="@color/primary_surface"
+    android:padding="16dp">
+
+<!-- HEADER -->
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <ImageView
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:src="@android:drawable/ic_menu_sort_by_size"
+        app:tint="@color/primary"/>
+
+    <TextView
+        android:id="@+id/tvNamaBarang"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_weight="1"
+        android:text="Nama Barang"
+        android:textColor="#191C1D"
+    android:textSize="16sp"
+    android:textStyle="bold"/>
+
+</LinearLayout>
+
+<!-- GARIS PEMBATAS MINIMALIS -->
+<View
+    android:layout_width="match_parent"
+    android:layout_height="1dp"
+    android:layout_marginTop="12dp"
+    android:layout_marginBottom="12dp"
+    android:background="@color/primary"/>
+
+<!-- BADGE JUMLAH BARANG -->
+<LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_status"
+    android:backgroundTint="@color/primary_surface"
+android:orientation="horizontal"
+android:paddingHorizontal="12dp"
+android:paddingVertical="6dp">
+
+<TextView
+    android:id="@+id/tvJumlah"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Jumlah"
+    android:textColor="@color/primary"
+android:textSize="13sp"
+android:textStyle="bold"/>
+
+</LinearLayout>
+
+    </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- TOP BAR BARU -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/primary_medium"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="16dp">
+
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:padding="8dp"
+        android:src="@android:drawable/ic_media_previous"
+        app:tint="#FFFFFF" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="Tambah Pesanan"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+</LinearLayout>
+
+    <!-- CONTENT AREA WITH SCROLLVIEW -->
+<ScrollView
+android:layout_width="match_parent"
+android:layout_height="0dp"
+android:layout_weight="1"
+android:fillViewport="true">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- SECTION HEADER: INFORMASI DASAR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@android:drawable/ic_dialog_info"
+            app:tint="@color/primary"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Informasi Dasar"
+            android:textColor="@color/primary"
+        android:textSize="16sp"
+        android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!-- MAIN CONTAINER CARD -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="14dp"
+        app:cardElevation="0dp"
+        app:cardBackgroundColor="#F2F4F5"
+    app:strokeWidth="1dp"
+    app:strokeColor="#E2E8F0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- SELECT VENDOR -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Pilih Vendor"
+            app:startIconDrawable="@android:drawable/ic_menu_agenda"
+            app:startIconTint="#667085"
+            app:boxBackgroundMode="outline"
+            app:boxStrokeColor="#94A3B8"
+            app:boxStrokeWidth="1dp"
+            app:hintTextColor="@color/primary">
+
+            <AutoCompleteTextView
+                android:id="@+id/edtVendor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#191C1D"
+                android:textSize="14sp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- ID BARANG (REMOVED) -->
+
+        <!-- ALAMAT VENDOR -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:hint="Alamat Lengkap Vendor"
+            app:startIconDrawable="@android:drawable/ic_menu_directions"
+            app:startIconTint="#667085"
+            app:boxStrokeColor="#94A3B8"
+            app:boxStrokeWidth="1dp"
+            app:boxBackgroundMode="outline"
+            app:hintTextColor="@color/primary">
+
+            <EditText
+                android:id="@+id/edtAlamatVendor"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:gravity="top"
+                android:textColor="#191C1D"
+                android:textSize="14sp"
+                android:paddingVertical="12dp"
+                android:inputType="textMultiLine"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- EMAIL & WA ROW -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:hint="Email Vendor"
+                app:startIconDrawable="@android:drawable/sym_action_email"
+                app:startIconTint="#667085"
+                app:boxStrokeColor="#94A3B8"
+                app:boxStrokeWidth="1dp"
+                app:boxBackgroundMode="outline"
+                app:hintTextColor="@color/primary">
+
+                <EditText
+                    android:id="@+id/edtEmailVendor"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="#191C1D"
+                    android:textSize="14sp"
+                    android:paddingVertical="12dp"
+                    android:inputType="textEmailAddress"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:hint="WA Vendor"
+                app:startIconDrawable="@android:drawable/sym_action_call"
+                app:startIconTint="#667085"
+                app:boxStrokeColor="#94A3B8"
+                app:boxStrokeWidth="1dp"
+                app:boxBackgroundMode="outline"
+                app:hintTextColor="@color/primary">
+
+                <EditText
+                    android:id="@+id/edtWaVendor"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="#191C1D"
+                    android:textSize="14sp"
+                    android:paddingVertical="12dp"
+                    android:inputType="phone"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <!-- PILIH BARANG -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="6dp"
+            android:text="Pilih Barang"
+            android:textColor="#667085"
+            android:textSize="13sp"
+            android:textStyle="bold"/>
+
+        <Spinner
+            android:id="@+id/spBarang"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_spinner"/>
+
+        <!-- JUMLAH -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:hint="Jumlah"
+            app:startIconDrawable="@android:drawable/ic_input_add"
+            app:startIconTint="#667085"
+            app:boxStrokeColor="#94A3B8"
+            app:boxStrokeWidth="1dp"
+            app:boxBackgroundMode="outline"
+            app:hintTextColor="@color/primary">
+
+            <EditText
+                android:id="@+id/edtJumlah"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#191C1D"
+                android:textSize="14sp"
+                android:paddingVertical="12dp"
+                android:inputType="number"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- PEMESAN (DISABLED STATE FLAT) -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:hint="Pemesan"
+            app:startIconDrawable="@android:drawable/ic_menu_edit"
+            app:startIconTint="#94A3B8"
+            app:boxStrokeColor="#CBD5E1"
+            app:boxStrokeWidth="1dp"
+            app:boxBackgroundMode="outline"
+            app:hintTextColor="@color/primary">
+
+            <EditText
+                android:id="@+id/edtPemesan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:enabled="false"
+                android:textSize="14sp"
+                android:paddingVertical="12dp"
+                android:textColor="#667085"
+                android:text="Admin"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- ALAMAT PEMESAN -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:hint="Alamat Pemesan"
+            app:startIconDrawable="@android:drawable/ic_menu_directions"
+            app:startIconTint="#667085"
+            app:boxStrokeColor="#94A3B8"
+            app:boxStrokeWidth="1dp"
+            app:boxBackgroundMode="outline"
+            app:hintTextColor="@color/primary">
+
+            <EditText
+                android:id="@+id/edtAlamatPemesan"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:gravity="top"
+                android:textColor="#191C1D"
+                android:textSize="14sp"
+                android:paddingVertical="12dp"
+                android:inputType="textMultiLine"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- TANGGAL & ESTIMASI ROW -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:hint="Tanggal Pesan"
+                app:startIconDrawable="@android:drawable/ic_menu_my_calendar"
+                app:startIconTint="#667085"
+                app:boxStrokeColor="#94A3B8"
+                app:boxStrokeWidth="1dp"
+                app:boxBackgroundMode="outline"
+                app:hintTextColor="@color/primary">
+
+                <EditText
+                    android:id="@+id/edtTanggalPesan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="#191C1D"
+                    android:textSize="14sp"
+                    android:paddingVertical="12dp"
+                    android:focusable="false"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:hint="Estimasi Kirim"
+                app:startIconDrawable="@android:drawable/ic_menu_my_calendar"
+                app:startIconTint="#667085"
+                app:boxStrokeColor="#94A3B8"
+                app:boxStrokeWidth="1dp"
+                app:boxBackgroundMode="outline"
+                app:hintTextColor="@color/primary">
+
+                <EditText
+                    android:id="@+id/edtTanggalKirim"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="#191C1D"
+                    android:textSize="14sp"
+                    android:paddingVertical="12dp"
+                    android:focusable="false"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+    </ScrollView>
+
+    <!-- BOTTOM SECTIONS: RECYCLERVIEW CAR -->
+<TextView
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Keranjang Pesanan"
+android:textColor="@color/primary"
+android:textStyle="bold"
+android:textSize="16sp"
+android:layout_marginStart="16dp"
+android:layout_marginTop="12dp"/>
+
+<androidx.recyclerview.widget.RecyclerView
+android:id="@+id/recyclerKeranjang"
+android:layout_width="match_parent"
+android:layout_height="150dp"
+android:layout_marginHorizontal="16dp"
+android:layout_marginTop="8dp"
+android:layout_marginBottom="16dp"
+android:background="#F2F4F5"/>
+
+    <!-- BOTTOM FIXED PANEL ACTION BUTTONS -->
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:padding="16dp"
+android:background="#FAFAFA"
+android:elevation="8dp"
+android:orientation="horizontal">
+
+<!-- SECONDARY ACTION BUTTON -->
+<com.google.android.material.button.MaterialButton
+    android:id="@+id/btnTambahKeranjang"
+    android:layout_width="0dp"
+    android:layout_height="52dp"
+    android:layout_weight="1"
+    android:layout_marginEnd="8dp"
+    android:text="Tambah Barang"
+    android:textAllCaps="false"
+    android:textColor="@color/primary"
+    android:textStyle="bold"
+    android:textSize="14sp"
+    app:backgroundTint="@color/primary_surface"
+    app:cornerRadius="12dp"
+    app:elevation="0dp"/>
+
+<!-- PRIMARY ACTION BUTTON -->
+<com.google.android.material.button.MaterialButton
+    android:id="@+id/btnLanjut"
+    android:layout_width="0dp"
+    android:layout_height="52dp"
+    android:layout_weight="1"
+    android:layout_marginStart="8dp"
+    android:text="Checkout"
+    android:textAllCaps="false"
+    android:textColor="#FFFFFF"
+    android:textStyle="bold"
+    android:textSize="14sp"
+    app:backgroundTint="@color/primary"
+    app:cornerRadius="12dp"
+    app:elevation="0dp"/>
+
+</LinearLayout>
+
+    </LinearLayout>

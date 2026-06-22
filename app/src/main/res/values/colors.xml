@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- PRIMARY: Sage Green Theme -->
+    <color name="primary">#527059</color>
+    <color name="primary_dark">#3C5743</color>
+    <color name="primary_medium">#688A71</color>
+    <color name="primary_container">#829E8A</color>
+    <color name="primary_fixed">#D8E5D9</color>
+    <color name="primary_light">#96A58E</color>
+    <color name="primary_surface">#F0F4EC</color>
+
+    <!-- ON PRIMARY -->
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#253A2A</color>
+
+    <!-- BACKGROUND & SURFACE -->
+    <color name="background">#F4F6F4</color>
+    <color name="surface_bg">#F4F6F4</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="surface_container">#EBEFEB</color>
+    <color name="surface_container_low">#F0F4EC</color>
+    <color name="surface_container_lowest">#FFFFFF</color>
+
+    <!-- ON SURFACE -->
+    <color name="on_surface">#1C231E</color>
+    <color name="on_surface_variant">#3C4A40</color>
+    <color name="text_secondary">#617265</color>
+    <color name="text_hint">#90A494</color>
+
+    <!-- OUTLINE -->
+    <color name="outline_variant">#C5D1C8</color>
+    <color name="divider">#DDE4DF</color>
+
+    <!-- ACCENT COLORS -->
+    <color name="accent_blue">#527059</color>
+    <color name="accent_blue_surface">#EAF2ED</color>
+    <color name="accent_amber">#D97706</color>
+    <color name="accent_amber_surface">#FEF3C7</color>
+    <color name="accent_red">#DC2626</color>
+    <color name="accent_red_surface">#FEE2E2</color>
+    <color name="accent_teal">#96A58E</color>
+    <color name="accent_teal_surface">#EAF2ED</color>
+
+    <!-- TERTIARY -->
+    <color name="tertiary_container">#A0B398</color>
+    <color name="on_tertiary_container">#1C231E</color>
+
+    <!-- ERROR -->
+    <color name="error">#DC2626</color>
+    <color name="error_surface">#FEE2E2</color>
+
+    <!-- STATUS COLORS -->
+    <color name="status_pending">#D97706</color>
+    <color name="status_pending_bg">#FEF3C7</color>
+    <color name="status_approved">#527059</color>
+    <color name="status_approved_bg">#EAF2ED</color>
+    <color name="status_rejected">#DC2626</color>
+    <color name="status_rejected_bg">#FEE2E2</color>
+
+    <!-- TOP BAR GRADIENT COLORS -->
+    <color name="topbar_start">#527059</color>
+    <color name="topbar_end">#5C7C65</color>
+
+    <!-- BOTTOM NAV -->
+    <color name="nav_active">#527059</color>
+    <color name="nav_inactive">#90A494</color>
+
+</resources>

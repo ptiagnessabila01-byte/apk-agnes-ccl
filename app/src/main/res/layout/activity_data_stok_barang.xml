@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- TOP BAR -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/primary_medium"
+    android:paddingHorizontal="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="Data Stok Barang"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+
+</RelativeLayout>
+
+    <!-- HEADER INFO -->
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="vertical"
+android:paddingHorizontal="16dp"
+android:paddingTop="20dp">
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Inventaris Gudang"
+    android:textColor="@color/primary"
+android:textSize="26sp"
+android:textStyle="bold"/>
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="4dp"
+    android:text="Kelola dan pantau seluruh stok barang perusahaan."
+    android:textColor="#667C70"
+android:textSize="13sp"/>
+
+</LinearLayout>
+
+    <!-- SEARCH CARD -->
+<androidx.cardview.widget.CardView
+android:layout_width="match_parent"
+android:layout_height="56dp"
+android:layout_marginStart="16dp"
+android:layout_marginTop="16dp"
+android:layout_marginEnd="16dp"
+app:cardBackgroundColor="@color/primary_medium"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="0dp">
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:gravity="center_vertical"
+android:orientation="horizontal"
+android:paddingHorizontal="16dp">
+
+<ImageView
+    android:layout_width="20dp"
+    android:layout_height="20dp"
+    android:src="@android:drawable/ic_menu_search"
+    app:tint="#FFFFFF"/>
+
+<EditText
+    android:id="@+id/etSearch"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:background="@android:color/transparent"
+    android:hint="Cari Barang..."
+    android:paddingStart="12dp"
+    android:textColor="#FFFFFF"
+    android:textColorHint="@color/primary_fixed"/>
+
+</LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- SUMMARY CARD -->
+<androidx.cardview.widget.CardView
+android:layout_width="match_parent"
+android:layout_height="90dp"
+android:layout_marginStart="16dp"
+android:layout_marginTop="16dp"
+android:layout_marginEnd="16dp"
+app:cardBackgroundColor="@color/primary_medium"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="0dp">
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:gravity="center_vertical"
+android:orientation="horizontal"
+android:padding="16dp">
+
+<LinearLayout
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Daftar Inventaris"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Monitoring stok barang secara realtime"
+        android:textColor="@color/primary_fixed"
+        android:textSize="12sp"/>
+
+</LinearLayout>
+
+<ImageView
+    android:layout_width="36dp"
+    android:layout_height="36dp"
+    android:src="@android:drawable/ic_menu_agenda"
+    app:tint="#FFFFFF"/>
+
+</LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- LIST BARANG -->
+<TextView
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:layout_marginStart="16dp"
+android:layout_marginTop="24dp"
+android:text="Daftar Barang"
+android:textColor="@color/primary"
+    android:textSize="16sp"
+    android:textStyle="bold"/>
+
+<androidx.cardview.widget.CardView
+android:layout_width="match_parent"
+android:layout_height="0dp"
+android:layout_weight="1"
+android:layout_margin="16dp"
+app:cardBackgroundColor="@color/primary_medium"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="0dp">
+
+<androidx.recyclerview.widget.RecyclerView
+android:id="@+id/recyclerBarang"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:padding="12dp"
+android:clipToPadding="false"/>
+
+    </androidx.cardview.widget.CardView>
+
+    </LinearLayout>

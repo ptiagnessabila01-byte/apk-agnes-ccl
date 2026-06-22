@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.myapplication">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+
+    <application
+        android:usesCleartextTraffic="true"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="WarehouseKu"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".CheckoutRequestActivity"/>
+
+        <!-- LOGIN -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- MAIN -->
+<!--        <activity-->
+<!--            android:name=".M"-->
+<!--            android:exported="false" />-->
+
+        <!-- DASHBOARD -->
+        <activity
+            android:name=".DashboardAdminActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DashboardGudangActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DashboardKaryawanActivity"
+            android:exported="false" />
+
+        <!-- ACTIVITY -->
+        <activity
+            android:name=".TerimaBarangActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PengajuanBarangActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DaftarPesananActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RequestSuccesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LaporanInventoryActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".NotificationActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ProfileKaryawanActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ProfilePetugasActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PermintaanMasukActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DataStokBarangActivity"
+            android:exported="false" />
+
+        <activity android:name=".TambahPesananActivity"
+            android:exported="false" />
+
+        <activity android:name=".ProfileAdminActivity"
+            android:exported="false"/>
+
+        <activity android:name=".DetailPesananSelesaiActivity"
+            android:exported="false"/>
+
+        <activity android:name=".TambahBarangActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".DaftarBarangActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".DetailPermintaanPetugasActivity"
+            android:exported="false"/>
+
+        <activity android:name=".ProsesPengeluaranBarangActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".BerhasilPengeluaranActivity"
+            android:exported="false"/>
+
+        <activity android:name=".TolakPermintaanActivity"
+            android:exported="false"/>
+
+        <activity android:name=".DetailTransaksiActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".RingkasanPesananActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".PesananBerhasilActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".ProsesPesananActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".ScanBarangActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+
+        <activity
+            android:name=".DetailPermintaanActivity" />
+
+
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths"/>
+        </provider>
+
+
+    </application>
+
+</manifest>

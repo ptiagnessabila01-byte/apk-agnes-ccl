@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- TOP BAR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/primary_medium"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="16dp">
+
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@android:drawable/ic_media_previous"
+        app:tint="#FFFFFF" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="Request Barang"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+</LinearLayout>
+
+    <!-- SCROLL CONTENT -->
+<ScrollView
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:fillViewport="true">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- ILLUSTRATION BADGE CENTER -->
+    <FrameLayout
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_marginTop="32dp">
+
+        <!-- Lingkaran Luar (Light Sage) -->
+        <View
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:background="@drawable/bg_circle_success_light"
+            android:backgroundTint="@color/primary_surface" />
+
+        <!-- Lingkaran Dalam (Medium Sage) -->
+        <View
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_circle_success_dark"
+            android:backgroundTint="#C2D5C9" />
+
+        <!-- Ikon Box Utama -->
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_box"
+            app:tint="@color/primary" />
+
+        <!-- Badge Checklist Sukses Kecil di Pojok -->
+        <LinearLayout
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:layout_gravity="bottom|end"
+            android:background="@drawable/bg_success_badge"
+            android:backgroundTint="@color/primary"
+            android:gravity="center">
+
+            <ImageView
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:src="@android:drawable/checkbox_on_background"
+                app:tint="#FFFFFF" />
+        </LinearLayout>
+
+    </FrameLayout>
+
+    <!-- TEXT BANNER SUKSES -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Pesanan Berhasil Dikirim"
+        android:textColor="@color/primary"
+    android:textSize="24sp"
+    android:textStyle="bold"
+    android:gravity="center" />
+
+    <TextView
+        android:layout_width="280dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:text="Pesanan Anda telah diteruskan ke vendor dan akan segera diproses."
+        android:textColor="#667085"
+    android:textSize="14sp" />
+
+    <!-- REFERENCE NUMBER SECTION (CARD MINIMALIS) -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        app:cardBackgroundColor="@color/primary_surface"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NOMOR REFERENSI"
+                android:textColor="#55665C"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.05" />
+
+            <TextView
+                android:id="@+id/tvReference"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="#RQ-2023-092284"
+                android:textColor="@color/primary"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/btnCopy"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_copy"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            app:tint="@color/primary" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
+
+<!-- ACTION BUTTONS (CONVERT KE MATERIAL CAPSULE MODERN) -->
+<com.google.android.material.button.MaterialButton
+    android:id="@+id/btnDashboard"
+    android:layout_width="match_parent"
+    android:layout_height="54dp"
+    android:layout_marginTop="40dp"
+    android:text="Kembali ke Dashboard"
+    android:textAllCaps="false"
+    android:textColor="#FFFFFF"
+    android:textSize="15sp"
+    android:textStyle="bold"
+    app:backgroundTint="@color/primary"
+app:cornerRadius="12dp"
+app:elevation="0dp" />
+
+<com.google.android.material.button.MaterialButton
+    android:id="@+id/btnDaftar"
+    android:layout_width="match_parent"
+    android:layout_height="54dp"
+    android:layout_marginTop="12dp"
+    android:layout_marginBottom="16dp"
+    android:text="Lihat Daftar Pesanan"
+    android:textAllCaps="false"
+    android:textColor="@color/primary"
+    android:textSize="15sp"
+    android:textStyle="bold"
+    app:backgroundTint="#FAFAFA"
+app:strokeColor="@color/primary"
+app:strokeWidth="1dp"
+app:cornerRadius="12dp"
+app:elevation="0dp" />
+
+</LinearLayout>
+
+    </ScrollView>
+
+    </LinearLayout>

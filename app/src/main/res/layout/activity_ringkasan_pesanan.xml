@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical">
+
+    <!-- TOP BAR -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/primary_medium"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="16dp">
+
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@android:drawable/ic_media_previous"
+        app:tint="#FFFFFF" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="Ringkasan Pesanan"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+</LinearLayout>
+
+    <!-- SCROLL CONTENT -->
+<ScrollView
+android:layout_width="match_parent"
+android:layout_height="0dp"
+android:layout_weight="1"
+android:fillViewport="true">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- SECTION 1: VENDOR INFO HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_marginTop="4dp">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@android:drawable/ic_menu_manage"
+            app:tint="@color/primary" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Informasi Vendor"
+            android:textColor="@color/primary"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- VENDOR INFO CARD -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        app:cardBackgroundColor="@color/primary_surface"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nama Vendor"
+            android:textColor="#55665C"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvVendor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="PT. Sawit Jaya Pratama"
+            android:textColor="@color/primary"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Alamat Lengkap"
+            android:textColor="#55665C"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvAlamatVendor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textColor="#191C1D"
+            android:textSize="14sp"
+            android:text="Jl. Industri No.45 Medan" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Email Vendor"
+            android:textColor="#55665C"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textColor="#191C1D"
+            android:textSize="14sp"
+            android:text="vendor@email.com" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="WA Vendor"
+            android:textColor="#55665C"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvWa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textColor="#191C1D"
+            android:textSize="14sp"
+            android:text="081234567890" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
+
+<!-- SECTION 2: ORDER DETAIL HEADER -->
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="24dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <ImageView
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:src="@android:drawable/ic_menu_agenda"
+        app:tint="@color/primary" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="Detail Pesanan"
+        android:textColor="@color/primary"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+</LinearLayout>
+
+<!-- ORDER DETAIL CARD -->
+<androidx.cardview.widget.CardView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp"
+    app:cardBackgroundColor="#F2F4F5"
+app:cardCornerRadius="12dp"
+app:cardElevation="0dp">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nama Barang"
+        android:textColor="#667085"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/tvBarang"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="Pupuk NPK Mutiara"
+        android:textColor="#191C1D"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Jumlah Kuantitas"
+        android:textColor="#667085"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/tvJumlah"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="25 Zak"
+        android:textColor="@color/primary"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Tanggal Dipesan"
+        android:textColor="#667085"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/tvTanggal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textColor="#191C1D"
+        android:textSize="14sp"
+        android:text="20 Oktober 2023" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Estimasi Pengiriman"
+        android:textColor="#667085"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/tvEstimasi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textColor="#191C1D"
+        android:textSize="14sp"
+        android:text="25 Oktober 2023" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Pemesan"
+        android:textColor="#667085"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/tvPemesan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textColor="#191C1D"
+        android:textSize="14sp">
+
+    </TextView>
+
+    <!-- SECTION 3: IMAGE REFERENCE HEADER -->
+</LinearLayout>
+</androidx.cardview.widget.CardView>
+
+<com.google.android.material.button.MaterialButton
+android:id="@+id/btnKirim"
+android:layout_width="match_parent"
+android:layout_height="54dp"
+android:layout_marginTop="32dp"
+android:text="Kirim Pesanan Sekarang"
+android:textAllCaps="false"
+android:textColor="#FFFFFF"
+android:textSize="15sp"
+android:textStyle="bold"
+app:backgroundTint="@color/primary"
+app:cornerRadius="12dp"
+app:elevation="0dp" />
+
+<com.google.android.material.button.MaterialButton
+android:id="@+id/btnEdit"
+android:layout_width="match_parent"
+android:layout_height="54dp"
+android:layout_marginTop="12dp"
+android:text="Ubah Pesanan"
+android:textAllCaps="false"
+android:textColor="@color/primary"
+android:textSize="15sp"
+android:textStyle="bold"
+app:backgroundTint="#FFFFFF"
+app:strokeColor="#C2D5C9"
+app:strokeWidth="1dp"
+app:cornerRadius="12dp"
+app:elevation="0dp" />
+
+    <!-- BOTTOM FOOTER NOTE -->
+<TextView
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="20dp"
+android:gravity="center"
+android:paddingBottom="16dp"
+android:text="Pastikan data barang dan alamat pengiriman sudah sesuai sebelum mengirimkan pesanan."
+android:textColor="#667085"
+android:textSize="12sp"/>
+
+    </LinearLayout>
+
+    </ScrollView>
+
+    </LinearLayout>

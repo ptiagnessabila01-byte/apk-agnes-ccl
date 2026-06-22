@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- TOP BAR -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:background="@color/primary_medium"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_media_previous"
+            app:tint="#FFFFFF" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:paddingStart="16dp"
+            android:text="Detail Permintaan"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:background="@color/primary"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Menunggu"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+
+    </LinearLayout>
+
+</LinearLayout>
+
+    <!-- REQUESTER CARD -->
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_margin="16dp"
+android:background="@color/primary_medium"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:gravity="center_vertical"
+android:orientation="horizontal">
+
+<TextView
+    android:layout_width="48dp"
+    android:layout_height="48dp"
+    android:background="@color/primary"
+android:gravity="center"
+android:text="BS"
+android:textColor="#FFFFFF"
+android:textSize="16sp"
+android:textStyle="bold" />
+
+<LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="16dp"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/txtUsername"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Budi Santoso"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Karyawan - Unit 3"
+        android:textColor="@color/primary_fixed"
+        android:textSize="13sp" />
+</LinearLayout>
+
+</LinearLayout>
+
+<View
+android:layout_width="match_parent"
+android:layout_height="1dp"
+android:layout_marginTop="16dp"
+android:layout_marginBottom="16dp"
+android:background="#9BB4A4" />
+
+<TextView
+android:id="@+id/txtTanggal"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Waktu Pengajuan"
+android:textColor="@color/primary_fixed"
+android:textSize="13sp"/>
+
+<TextView
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:layout_marginTop="6dp"
+android:text="#PRQ-20260609-007"
+android:textColor="#FFFFFF"
+android:textSize="14sp"
+android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- DETAIL BARANG -->
+<LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+android:background="@color/primary_medium"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+<TextView
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Detail Barang"
+android:textColor="#FFFFFF"
+android:textSize="16sp"
+android:textStyle="bold" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerBarang"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"/>
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="16dp"
+android:orientation="horizontal">
+
+<LinearLayout
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ID Barang"
+        android:textColor="@color/primary_fixed"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/txtIdBarang"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="-"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtSku"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="-"
+        android:textColor="#FFFFFF"/>
+</LinearLayout>
+
+<LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jumlah"
+        android:textColor="@color/primary_fixed"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/txtJumlah"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0 pcs"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+</LinearLayout>
+
+</LinearLayout>
+
+<TextView
+android:id="@+id/txtNamaBarang"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:layout_marginTop="12dp"
+android:text="Nama Barang"
+android:textColor="#FFFFFF"
+android:textSize="20sp"
+android:textStyle="bold"/>
+
+<TextView
+android:id="@+id/txtStatus"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:layout_marginTop="8dp"
+android:text="Pending"
+android:textColor="@color/primary"
+    android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtAksiPetugas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Menunggu Persetujuan"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+
+
+    <TextView
+        android:id="@+id/txtTotalBarang"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total Barang"/>
+
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="16dp"
+android:background="#667C70"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+<TextView
+android:id="@+id/txtKeterangan"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="-"
+android:textColor="#FFFFFF"
+android:textStyle="italic"/>
+
+    </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- STOK -->
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_margin="16dp"
+android:background="@color/primary_medium"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+<TextView
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Pengecekan Stok"
+android:textColor="#FFFFFF"
+android:textSize="16sp"
+android:textStyle="bold" />
+
+<TextView
+android:id="@+id/txtStok"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:layout_marginTop="12dp"
+android:text="8"
+android:textColor="#FFFFFF"
+android:textSize="48sp"
+android:textStyle="bold" />
+
+<TextView
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="pcs tersedia"
+android:textColor="@color/primary_fixed"
+android:textSize="12sp" />
+
+<ProgressBar
+android:id="@+id/progressStock"
+style="?android:attr/progressBarStyleHorizontal"
+android:layout_width="match_parent"
+android:layout_height="8dp"
+android:layout_marginTop="16dp"
+android:max="30"
+android:progress="8"
+android:progressTint="@color/primary" />
+
+<TextView
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:layout_marginTop="12dp"
+android:text="Stok Mencukupi"
+android:textColor="@color/primary"
+    android:textStyle="bold" />
+
+<TextView
+android:id="@+id/txtKodeRequest"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Kode Request"
+android:textColor="#FFFFFF"
+android:textSize="16sp"
+android:textStyle="bold"
+android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+
+    <!-- BUTTONS ACTION -->
+<LinearLayout
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginHorizontal="16dp"
+android:layout_marginBottom="24dp"
+android:gravity="center"
+android:orientation="horizontal">
+
+<!-- BUTTON TOLAK MODERN OUTLINE -->
+<com.google.android.material.button.MaterialButton
+    android:id="@+id/btnTolak"
+    android:layout_width="0dp"
+    android:layout_height="50dp"
+    android:layout_marginEnd="8dp"
+    android:layout_weight="1"
+    android:text="Tolak"
+    android:textAllCaps="false"
+    android:textColor="#BA1A1A"
+    android:textStyle="bold"
+    app:backgroundTint="#FFFFFF"
+    app:strokeColor="#BA1A1A"
+    app:strokeWidth="1.5dp"
+    app:cornerRadius="12dp"/>
+
+<!-- BUTTON SETUJUI SOLID HIJAU TUA -->
+<com.google.android.material.button.MaterialButton
+    android:id="@+id/btnSetujui"
+    android:layout_width="0dp"
+    android:layout_height="50dp"
+    android:layout_marginStart="8dp"
+    android:layout_weight="1"
+    android:text="Setujui"
+    android:textAllCaps="false"
+    android:textColor="#FFFFFF"
+    android:textStyle="bold"
+    app:backgroundTint="@color/primary"
+    app:cornerRadius="12dp" />
+
+</LinearLayout>
+
+    </LinearLayout>
+
+    </ScrollView>
