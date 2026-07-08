@@ -4,10 +4,10 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginHorizontal="12dp"
-    android:layout_marginVertical="6dp"
+    android:layout_marginHorizontal="0dp"
+    android:layout_marginVertical="0dp"
     app:cardBackgroundColor="#FFFFFF"
-    app:cardCornerRadius="14dp"
+    app:cardCornerRadius="0dp"
     app:cardElevation="0dp"
     app:strokeColor="#E2E8F0"
     app:strokeWidth="1dp">
@@ -17,7 +17,7 @@
         android:layout_height="wrap_content"
         android:orientation="horizontal"
         android:gravity="center_vertical"
-        android:background="@color/primary_surface"
+        android:background="#FFFFFF"
         android:padding="14dp">
 
         <TextView

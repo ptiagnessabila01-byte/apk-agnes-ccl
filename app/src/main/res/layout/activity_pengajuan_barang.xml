@@ -257,11 +257,21 @@ android:fillViewport="true">
         android:textSize="14sp"
         android:hint="Pilih tanggal"/>
 
-    <EditText
-        android:id="@+id/etPengaju"
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Nama Pengaju (Karyawan Gudang)"
+        android:textColor="#191C1D"
+        android:textSize="13sp"
+        android:textStyle="bold"/>
+
+    <Spinner
+        android:id="@+id/spPengaju"
         android:layout_width="match_parent"
         android:layout_height="52dp"
-        android:hint="Nama Pengaju"/>
+        android:layout_marginTop="6dp"
+        android:background="@drawable/bg_spinner"/>
 
 
 </LinearLayout>

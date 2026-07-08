@@ -25,7 +25,11 @@ import com.example.myapplication.data.LaporanResponse;
 import com.itextpdf.text.Document;
 import com.itextpdf.text.Paragraph;
 import com.itextpdf.text.pdf.PdfWriter;
-
+import com.itextpdf.text.pdf.PdfPTable;
+import com.itextpdf.text.pdf.PdfPCell;
+import com.itextpdf.text.Phrase;
+import com.itextpdf.text.Element;
+import com.itextpdf.text.BaseColor;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.util.Calendar;
@@ -287,43 +291,45 @@ public class LaporanInventoryActivity extends AppCompatActivity {
             );
 
             document.add(
-                    new Paragraph("---------------------------")
+                    new Paragraph(" ")
             );
 
-            for (LaporanInventory item : laporanList) {
+            PdfPTable table = new PdfPTable(4);
+            table.setWidthPercentage(100);
+            table.setWidths(new float[]{3f, 1f, 2f, 2f});
 
-                document.add(
-                        new Paragraph(
-                                "Barang : "
-                                        + item.getNama_barang()
-                        )
-                );
-
-                document.add(
-                        new Paragraph(
-                                "Jumlah : "
-                                        + item.getJumlah()
-                        )
-                );
-
-                document.add(
-                        new Paragraph(
-                                "Status : "
-                                        + item.getStatus()
-                        )
-                );
-
-                document.add(
-                        new Paragraph(
-                                "Tanggal : "
-                                        + item.getTanggal()
-                        )
-                );
-
-                document.add(
-                        new Paragraph(" ")
-                );
+            String[] headers = {"Nama Barang", "Qty", "Tanggal", "Status"};
+            for (String header : headers) {
+                PdfPCell cell = new PdfPCell(new Phrase(header));
+                cell.setHorizontalAlignment(Element.ALIGN_CENTER);
+                cell.setPadding(6);
+                cell.setBackgroundColor(BaseColor.LIGHT_GRAY);
+                table.addCell(cell);
             }
+
+            for (LaporanInventory item : laporanList) {
+                
+                PdfPCell cellNama = new PdfPCell(new Phrase(item.getNama_barang() == null ? "-" : item.getNama_barang()));
+                cellNama.setPadding(6);
+                table.addCell(cellNama);
+
+                PdfPCell cellQty = new PdfPCell(new Phrase(item.getJumlah()));
+                cellQty.setHorizontalAlignment(Element.ALIGN_CENTER);
+                cellQty.setPadding(6);
+                table.addCell(cellQty);
+
+                PdfPCell cellTgl = new PdfPCell(new Phrase(item.getTanggal()));
+                cellTgl.setHorizontalAlignment(Element.ALIGN_CENTER);
+                cellTgl.setPadding(6);
+                table.addCell(cellTgl);
+
+                PdfPCell cellStatus = new PdfPCell(new Phrase(item.getStatus()));
+                cellStatus.setHorizontalAlignment(Element.ALIGN_CENTER);
+                cellStatus.setPadding(6);
+                table.addCell(cellStatus);
+            }
+
+            document.add(table);
 
             document.close();
 

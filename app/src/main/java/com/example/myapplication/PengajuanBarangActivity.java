@@ -34,11 +34,12 @@
 
         Spinner spBarang;
         Spinner spJenisBarang;
+        Spinner spPengaju;
 
 
         EditText etJumlah,
                 etTanggal;
-        EditText etPengaju;
+
 
         ImageButton btnPlus,
                 btnMinus;
@@ -79,8 +80,9 @@
             etTanggal =
                     findViewById(R.id.etTanggal);
 
-            etPengaju =
-                    findViewById(R.id.etPengaju);
+            spPengaju =
+                    findViewById(R.id.spPengaju);
+
 
             btnPlus =
                     findViewById(R.id.btnPlus);
@@ -100,7 +102,27 @@
             tvStok =
                     findViewById(R.id.tvStok);
 
+            spPengaju =
+                    findViewById(R.id.spPengaju);
+
             etJumlah.setText("1");
+
+            // Setup Pengaju Spinner
+            ArrayList<String> listPengaju = new ArrayList<>();
+            listPengaju.add("Pilih Nama Pengaju (Gudang)");
+            listPengaju.add("Karyawan Gudang Utama");
+            listPengaju.add("Karyawan Gudang Cabang 1");
+            listPengaju.add("Karyawan Gudang Cabang 2");
+            listPengaju.add("Karyawan Gudang Sparepart");
+            listPengaju.add("Karyawan Gudang Bahan Baku");
+
+            ArrayAdapter<String> adapterPengaju = new ArrayAdapter<>(
+                    this,
+                    android.R.layout.simple_spinner_item,
+                    listPengaju
+            );
+            adapterPengaju.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+            spPengaju.setAdapter(adapterPengaju);
 
             loadSpinnerBarang();
 
